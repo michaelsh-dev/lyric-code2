@@ -1,69 +1,139 @@
-# Lyrics-as-Code · "Miss You" (VS Code 3D kinetic typography)
+# Lyrics-as-Code — Miss You
 
-Video vertikal 9:16 (1080x1920, 30fps) – lirik diubah jadi kode TypeScript yang diketik di editor VS Code 3D.
+A cinematic 3D kinetic typography project that transforms song lyrics into animated TypeScript code inside a VS Code-inspired editor.
 
-## Struktur
+The project renders a vertical video with lyrics appearing as if they are being typed in a 3D code editor, synchronized with the song's vocal syllables.
+
+## Preview
+
+- **Video format:** Vertical 9:16
+- **Resolution:** 1080 × 1920
+- **Frame rate:** 30 FPS
+- **Visual style:** 3D VS Code-inspired editor
+- **Typography:** JetBrains Mono
+- **Animation:** Syllable-synchronized code typing
+
+## Project Structure
+
+```text
+├── render.py                  # Main rendering script and visual settings
+├── lyrics.json                # Lyrics, code tokens, and character timing
+├── requirements.txt           # Python dependencies
+├── tools/
+│   ├── make_lyrics.py         # Generates lyrics.json from syllable timings
+│   └── separate_vocals.py     # Optional vocal separation tool
+├── audio/                     # Audio files (MP3)
+├── fonts/                     # JetBrains Mono font (OFL)
+└── output/                    # Rendered video and preview images
 ```
-render.py              <- skrip utama (semua pengaturan visual ada di blok "PENGATURAN" paling atas)
-lyrics.json            <- lirik jadi kode + waktu ketik tiap huruf  (INI yang paling sering diedit)
-tools/make_lyrics.py   <- pembuat lyrics.json (onset tiap suku kata hasil analisis vokal ada di sini)
-tools/separate_vocals.py <- memisahkan vokal dari musik (opsional, untuk menganalisis timing lagu lain)
-audio/                 <- lagu (mp3)
-fonts/                 <- JetBrains Mono (OFL)
-output/                <- hasil render (sudah ada miss_you_vscode_kinetic.mp4)
+
+## Requirements
+
+- Python 3.9+
+- FFmpeg
+- Dependencies listed in `requirements.txt`
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
 ```
 
-## Cara menjalankan ulang (langkah demi langkah)
-1. Install **Python 3.9+** dan **ffmpeg** (cek: `python --version` dan `ffmpeg -version`).
-   - Windows: `winget install Gyan.FFmpeg` | Mac: `brew install ffmpeg` | Linux: `sudo apt install ffmpeg`
-2. Buka terminal di folder proyek ini (yang ada `render.py`), lalu:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. (Opsional, kalau habis edit timing/kode di `tools/make_lyrics.py`)
-   ```bash
-   python tools/make_lyrics.py        # menimpa lyrics.json
-   ```
-4. Cek cepat dulu tanpa render penuh (hasil PNG ada di folder output/):
-   ```bash
-   python render.py --png 4 9.5 14 31 36 41
-   ```
-5. Render penuh + audio (sekitar 5-8 menit):
-   ```bash
-   python render.py
-   ```
-   Hasil: `output/miss_you_vscode_kinetic.mp4`
-   (Windows kalau `python` tidak dikenali, pakai `py render.py`.)
+Check Python and FFmpeg:
 
-Render sebagian: `python render.py --frames 0 300 --out output/part1.mp4 --no-audio`
+```bash
+python --version
+ffmpeg -version
+```
 
-## Geser timing tanpa ribet
-- Semua ketikan terasa **terlalu cepat / terlalu awal** dibanding vokal? Di `render.py` ubah
-  `TYPE_OFFSET` (mis. `0.15` = semua ketikan telat 0.15 detik, `-0.15` = lebih awal). Tidak perlu generate ulang.
-- Satu baris saja yang meleset? Ubah onset baris itu di `tools/make_lyrics.py`
-  (`spread(awal, akhir, jumlah_suku_kata)`), jalankan langkah 3, lalu render.
-- Ketikan terasa kurang mengalir / terlalu mengalir? `SYL_FILL` (0.5 = lebih cepat, 0.95 = lebih pelan)
-  dan `HOLD` (lama nada terakhir ditahan) di `tools/make_lyrics.py`.
+## How to Run
 
-## Cara edit
-1. **Ganti/benerin timing** -> buka `tools/make_lyrics.py`, ubah angka onset suku kata di `LYRICS`
-   (mis. `spread(3.29, 5.47, 5)` = 5 suku kata dari detik 3.29 sampai 5.47), lalu:
-   `python tools/make_lyrics.py` (menimpa lyrics.json) dan render ulang.
-   Atau edit langsung `times` (detik muncul tiap huruf) di `lyrics.json`.
-2. **Ganti kode untuk satu lirik** -> ubah token di `LYRICS`: `K("teks", "warna", suku_awal, suku_akhir)`.
-   Warna: comment, keyword, func, var, green, amber, punct.
-   Token tanpa suku kata (mis. `K("(", "amber")`) = tanda baca, otomatis diketik cepat setelah token sebelumnya.
-   Opsi: `sug=[...]` popup autocomplete, `squig=True` garis merah bergelombang.
-3. **Tampilan** -> blok PENGATURAN di `render.py`:
-   `FS/LH` ukuran font, `COLORS` warna syntax, `CHAR_FADE` kehalusan ketikan,
-   `CAM_FOLLOW` kelembutan gerak kamera, `T_TERM`/`CAM_FINAL` waktu terminal & kamera mundur,
-   `FLASH_AT` hentakan besar. Gerak kamera (yaw/pitch/roll/zoom) ada di fungsi `camera()`.
-4. **Lagu lain** -> ganti file di `audio/`, ubah `AUDIO`, `DUR`, `BPM`, `PH` di render.py, lalu buat timing baru.
+### 1. Generate Lyrics Data (Optional)
 
-## Catatan timing
-Tempo lagu 105 BPM. Timing diambil dari **stem vokal** (vokal dipisahkan dari musik dengan MDX-Net, lalu
-dianalisis: pitch tracking + envelope energi). Tiap suku kata dipetakan ke awal nadanya, dan huruf-huruf
-token kode diketik saat suku kata itu dinyanyikan. Nada yang ditahan = huruf mengalir pelan.
-Ini bukan forced-alignment otomatis per kata (model bicara gagal pada suara menyanyi), jadi beberapa onset
-suku kata di baris panjang masih estimasi. Kalau ada yang meleset, geser angka onset-nya di
-`tools/make_lyrics.py` (daftar `[detik, detik, ...]` per baris) lalu render ulang.
+If you modify syllable timings or lyric tokens in `tools/make_lyrics.py`, regenerate the JSON file:
+
+```bash
+python tools/make_lyrics.py
+```
+
+### 2. Preview Frames
+
+Generate preview images at selected timestamps:
+
+```bash
+python render.py --png 4 9.5 14 31 36 41
+```
+
+Preview images will be saved in the `output/` directory.
+
+### 3. Render the Full Video
+
+```bash
+python render.py
+```
+
+The rendered video will be saved as:
+
+```text
+output/miss_you_vscode_kinetic.mp4
+```
+
+### 4. Render a Specific Frame Range
+
+```bash
+python render.py --frames 0 300 --out output/part1.mp4 --no-audio
+```
+
+## Customization
+
+### Timing Adjustment
+
+- `TYPE_OFFSET`: Adjusts the overall typing synchronization.
+  - `0.15` moves typing 0.15 seconds later.
+  - `-0.15` moves typing 0.15 seconds earlier.
+- `SYL_FILL`: Controls how quickly characters appear within a syllable.
+- `HOLD`: Controls how long the final note is sustained.
+
+### Lyrics and Code
+
+Edit `tools/make_lyrics.py` to modify lyric lines, syllable onsets, and code tokens.
+
+You can also edit character-level timing directly in `lyrics.json`.
+
+### Visual Settings
+
+The `PENGATURAN` section at the top of `render.py` controls:
+
+- Font size and line height
+- Syntax highlighting colors
+- Character fade animation
+- Camera movement and follow behavior
+- Terminal timing and camera pullback
+- Visual impact effects
+
+### Using Another Song
+
+To work with another song:
+
+1. Replace the audio file in `audio/`.
+2. Update the audio configuration (`AUDIO`, `DUR`, `BPM`, and `PH`) in `render.py`.
+3. Generate new lyric timing data.
+4. Render the video again.
+
+## Timing Methodology
+
+The lyric synchronization is based on vocal stems separated using MDX-Net.
+
+Vocal timing is analyzed using pitch tracking and energy envelopes. Syllable onsets are then mapped to the corresponding code characters, creating the effect of lyrics being typed in synchronization with the vocals.
+
+This is not fully automated word-level forced alignment. Some syllable onsets, especially in longer lines, are estimated and may require manual adjustment.
+
+## Credits and Assets
+
+- **Font:** JetBrains Mono
+- **Font License:** SIL Open Font License (OFL)
+- **Tools:** Python, FFmpeg, MDX-Net
+
+## License
+
+Specify a license before allowing others to reuse or redistribute this project.
