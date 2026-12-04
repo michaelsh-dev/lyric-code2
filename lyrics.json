@@ -1,0 +1,979 @@
+{
+  "meta": {
+    "title": "miss_you.ts",
+    "bpm": 105,
+    "beat_phase": 0.26,
+    "duration": 43.6
+  },
+  "entries": [
+    {
+      "lyric": "(intro)",
+      "lines": [
+        [
+          {
+            "text": "// miss you",
+            "color": "comment",
+            "times": [
+              0.7,
+              0.773,
+              0.845,
+              0.918,
+              0.991,
+              1.064,
+              1.136,
+              1.209,
+              1.282,
+              1.355,
+              1.427
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "(intro)",
+      "lines": [
+        [
+          {
+            "text": "async ",
+            "color": "keyword",
+            "times": [
+              1.6,
+              1.642,
+              1.685,
+              1.727,
+              1.769,
+              1.812
+            ]
+          },
+          {
+            "text": "function ",
+            "color": "keyword",
+            "times": [
+              1.854,
+              1.896,
+              1.938,
+              1.981,
+              2.023,
+              2.065,
+              2.108,
+              2.15,
+              2.192
+            ]
+          },
+          {
+            "text": "missYou",
+            "color": "func",
+            "times": [
+              2.235,
+              2.277,
+              2.319,
+              2.362,
+              2.404,
+              2.446,
+              2.488
+            ]
+          },
+          {
+            "text": "()",
+            "color": "amber",
+            "times": [
+              2.531,
+              2.573
+            ]
+          },
+          {
+            "text": " {",
+            "color": "punct",
+            "times": [
+              2.615,
+              2.658
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "But what if I call?",
+      "syllables": [
+        3.0431,
+        3.3025,
+        4.0408,
+        4.5995,
+        5.7669
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "whatIf",
+            "color": "func",
+            "times": [
+              3.0431,
+              3.1529,
+              3.3025,
+              3.6165,
+              4.0408,
+              4.278
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              4.34
+            ]
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              4.5995
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              4.6503
+            ]
+          },
+          {
+            "text": "call",
+            "color": "func",
+            "times": [
+              5.7669,
+              5.9919,
+              6.2169,
+              6.4419
+            ]
+          },
+          {
+            "text": "())",
+            "color": "amber",
+            "times": [
+              6.4919,
+              6.5419,
+              6.5919
+            ]
+          },
+          {
+            "text": ";",
+            "color": "punct",
+            "times": [
+              6.6419
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "And you pick up the phone?",
+      "syllables": [
+        7.902,
+        8.5506,
+        8.8698,
+        9.1692,
+        9.52,
+        10.1
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "await ",
+            "color": "keyword",
+            "times": [
+              7.902,
+              7.9943,
+              8.0855,
+              8.1777,
+              8.2699,
+              8.3611
+            ]
+          },
+          {
+            "text": "you",
+            "color": "var",
+            "times": [
+              8.5506,
+              8.6415,
+              8.7315
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              8.7799
+            ]
+          },
+          {
+            "text": "pickUp",
+            "color": "func",
+            "times": [
+              8.8698,
+              8.9543,
+              9.0398,
+              9.1692,
+              9.3254,
+              9.4816
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              9.5268
+            ]
+          },
+          {
+            "text": "phone",
+            "color": "green",
+            "times": [
+              9.72,
+              9.8889,
+              10.0577,
+              10.3166,
+              10.7666
+            ],
+            "sug": [
+              "phone",
+              "photo",
+              "voicemail"
+            ]
+          },
+          {
+            "text": ")",
+            "color": "amber",
+            "times": [
+              10.8166
+            ]
+          },
+          {
+            "text": ";",
+            "color": "punct",
+            "times": [
+              10.8666
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "And I use this holiday to make my way to your ghost",
+      "syllables": [
+        12.1233,
+        12.4127,
+        12.702,
+        12.9814,
+        13.39,
+        13.7097,
+        13.8394,
+        14.1188,
+        14.203,
+        14.4181,
+        14.61,
+        14.813,
+        14.9868,
+        15.2462
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              12.1233
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              12.175
+            ]
+          },
+          {
+            "text": "use",
+            "color": "func",
+            "times": [
+              12.702,
+              12.8207,
+              12.9814
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              13.0381
+            ]
+          },
+          {
+            "text": "holiday",
+            "color": "green",
+            "times": [
+              13.39,
+              13.4813,
+              13.5711,
+              13.7097,
+              13.765,
+              13.8394,
+              13.9578
+            ]
+          },
+          {
+            "text": ")",
+            "color": "amber",
+            "times": [
+              14.0266
+            ]
+          }
+        ],
+        [
+          {
+            "text": "    ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              14.0954
+            ]
+          },
+          {
+            "text": "makeMyWay",
+            "color": "func",
+            "times": [
+              14.1188,
+              14.1428,
+              14.1665,
+              14.203,
+              14.2947,
+              14.4181,
+              14.4994,
+              14.61,
+              14.696
+            ]
+          },
+          {
+            "text": "()",
+            "color": "amber",
+            "times": [
+              14.746,
+              14.796
+            ]
+          }
+        ],
+        [
+          {
+            "text": "    ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              14.8411
+            ]
+          },
+          {
+            "text": "to",
+            "color": "keyword",
+            "times": [
+              14.813,
+              14.8871
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              14.9297
+            ]
+          },
+          {
+            "text": "yourGhost",
+            "color": "green",
+            "times": [
+              14.9868,
+              15.0315,
+              15.075,
+              15.1197,
+              15.1632,
+              15.2462,
+              15.3442,
+              15.4422,
+              15.5392
+            ],
+            "sug": [
+              "yourGhost",
+              "ghostWriter",
+              "ghosted"
+            ],
+            "squig": true
+          },
+          {
+            "text": ")",
+            "color": "amber",
+            "times": [
+              15.5892
+            ]
+          },
+          {
+            "text": ";",
+            "color": "punct",
+            "times": [
+              15.6392
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "But, what if you're lonely?",
+      "syllables": [
+        15.7442,
+        16.1832,
+        16.4825,
+        17.171,
+        18.2884,
+        19.7551
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "whatIf",
+            "color": "func",
+            "times": [
+              15.7442,
+              15.9311,
+              16.1832,
+              16.3108,
+              16.4825,
+              16.7751
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              16.8325
+            ]
+          },
+          {
+            "text": "you",
+            "color": "var",
+            "times": [
+              17.171,
+              17.4575,
+              17.744
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              17.7918
+            ]
+          },
+          {
+            "text": "lonely",
+            "color": "green",
+            "times": [
+              18.2884,
+              18.5919,
+              18.8953,
+              19.7551,
+              19.9481,
+              20.1401
+            ]
+          },
+          {
+            "text": ")",
+            "color": "amber",
+            "times": [
+              20.1901
+            ]
+          },
+          {
+            "text": ";",
+            "color": "punct",
+            "times": [
+              20.2401
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "And you know I am too?",
+      "syllables": [
+        21.7506,
+        22.02,
+        22.2794,
+        22.5986,
+        23.1873,
+        24.0454
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "you",
+            "color": "var",
+            "times": [
+              21.7506,
+              21.8653,
+              22.02
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              22.0524
+            ]
+          },
+          {
+            "text": "know",
+            "color": "func",
+            "times": [
+              22.2794,
+              22.3469,
+              22.4144,
+              22.4832
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              22.5446
+            ]
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              22.5986
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              22.6426
+            ]
+          },
+          {
+            "text": "am",
+            "color": "func",
+            "times": [
+              23.1873,
+              23.5523
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              23.6163
+            ]
+          },
+          {
+            "text": "\"too\"",
+            "color": "amber",
+            "times": [
+              24.0454,
+              24.1524,
+              24.2594,
+              24.3664,
+              24.4734
+            ]
+          },
+          {
+            "text": "));",
+            "color": "punct",
+            "times": [
+              24.5234,
+              24.5734,
+              24.6234
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "And I get the chance to say",
+      "syllables": [
+        25.1728,
+        25.4621,
+        26.2204,
+        26.3202,
+        26.7492,
+        27.5574,
+        28.1959
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              25.1728
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              25.2099
+            ]
+          },
+          {
+            "text": "get",
+            "color": "func",
+            "times": [
+              26.2204,
+              26.2629,
+              26.3202
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              26.3852
+            ]
+          },
+          {
+            "text": "chance",
+            "color": "green",
+            "times": [
+              26.7492,
+              26.8638,
+              26.9783,
+              27.0929,
+              27.2075,
+              27.322
+            ]
+          },
+          {
+            "text": ")",
+            "color": "amber",
+            "times": [
+              27.3664
+            ]
+          }
+        ],
+        [
+          {
+            "text": "    ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              27.4108
+            ]
+          },
+          {
+            "text": "to",
+            "color": "keyword",
+            "times": [
+              27.5574,
+              27.829
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              27.8831
+            ]
+          },
+          {
+            "text": "\"say\"",
+            "color": "amber",
+            "times": [
+              28.1959,
+              28.3689,
+              28.5429,
+              28.7159,
+              28.8899
+            ]
+          },
+          {
+            "text": ");",
+            "color": "punct",
+            "times": [
+              28.9399,
+              28.9899
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "I wish I didn't, but I miss you",
+      "syllables": [
+        30.0417,
+        30.4707,
+        30.8898,
+        31.0395,
+        31.2989,
+        31.8875,
+        32.3166,
+        32.9252,
+        33.1846
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "wish",
+            "color": "func",
+            "times": [
+              30.0417,
+              30.2246,
+              30.4707,
+              30.6486
+            ]
+          },
+          {
+            "text": "(!",
+            "color": "punct",
+            "times": [
+              30.7052,
+              30.7618
+            ]
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              30.8898
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              30.9175
+            ]
+          },
+          {
+            "text": "did",
+            "color": "green",
+            "times": [
+              31.0395,
+              31.15,
+              31.2989
+            ]
+          },
+          {
+            "text": ")",
+            "color": "amber",
+            "times": [
+              31.3551
+            ]
+          }
+        ],
+        [
+          {
+            "text": "    ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              31.4114
+            ]
+          },
+          {
+            "text": "but",
+            "color": "keyword",
+            "times": [
+              31.8875,
+              32.0087,
+              32.1307
+            ]
+          },
+          {
+            "text": "(",
+            "color": "amber",
+            "times": [
+              32.1716
+            ]
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              32.3166
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              32.3747
+            ]
+          },
+          {
+            "text": "missYou",
+            "color": "func",
+            "times": [
+              32.9252,
+              32.9802,
+              33.0352,
+              33.0902,
+              33.1846,
+              33.3116,
+              33.4396
+            ]
+          },
+          {
+            "text": "());",
+            "color": "punct",
+            "times": [
+              33.4896,
+              33.5396,
+              33.5896,
+              33.6396
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "I miss you",
+      "syllables": [
+        34.2522,
+        34.5814,
+        35.1701
+      ],
+      "lines": [
+        [
+          {
+            "text": "  ",
+            "color": "punct",
+            "indent": true
+          },
+          {
+            "text": "return ",
+            "color": "keyword",
+            "times": [
+              34.2522,
+              34.292,
+              34.3319,
+              34.3717,
+              34.4124,
+              34.4523,
+              34.4922
+            ]
+          },
+          {
+            "text": "i",
+            "color": "var",
+            "times": [
+              34.5814
+            ]
+          },
+          {
+            "text": ".",
+            "color": "punct",
+            "times": [
+              34.6313
+            ]
+          },
+          {
+            "text": "missYou",
+            "color": "func",
+            "times": [
+              35.1701,
+              35.2991,
+              35.4271,
+              35.5561,
+              35.6841,
+              35.8131,
+              35.9411
+            ]
+          },
+          {
+            "text": "()",
+            "color": "amber",
+            "times": [
+              35.9911,
+              36.0411
+            ]
+          },
+          {
+            "text": ";",
+            "color": "punct",
+            "times": [
+              36.0911
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "lyric": "",
+      "syllables": [
+        39.0313
+      ],
+      "lines": [
+        [
+          {
+            "text": "}",
+            "color": "punct",
+            "times": [
+              39.0313
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}
